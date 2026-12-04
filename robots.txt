@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mistrydhairya.github.io/sitemap.xml
